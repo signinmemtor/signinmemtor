@@ -8,7 +8,7 @@
 
 <br/>
 
-[GitHub](https://img.shields.io/badge/GitHub- SiGnInMemtor-111827?style=for-the-badge&logo=github&logoColor=white)(https://github.com/signinmemtor)
+[![GitHub](https://img.shields.io/badge/GitHub- SiGnInMemtor-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/signinmemtor)
 [![Email](https://img.shields.io/badge/Email-Get%20in%20touch-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:signinmemtor@gmail.com)
 ![Profile views](https://komarev.com/ghpvc/?username=signinmemtor&style=for-the-badge&color=2563EB&label=PROFILE+VIEWS)
 
